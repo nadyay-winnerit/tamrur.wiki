@@ -9,7 +9,7 @@ https://nyequtiel.blogspot.com/2020/09/blog-post.html
 
 ***
 
-### חומר עזר: XPATH / CSS באתר w3schools
+### חומר עזר: XPATH / CSS 
 
 https://www.w3schools.com/cssref/css_selectors.php
 
